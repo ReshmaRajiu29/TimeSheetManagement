@@ -1,0 +1,33 @@
+{
+  "@quasar/qmarkdown": {},
+  "@quasar/testing-quality": {
+    "options": [
+      "scripts"
+    ]
+  },
+  "@quasar/qenv": {
+    "common_root_object": "none",
+    "add_qenv_to_gitignore": false
+  },
+  "@quasar/icon-genie": {
+    "minify_dev": "pngquant",
+    "minify_build": "zopfli",
+    "cordova": {
+      "background_color": "#000074",
+      "splashscreen_type": "pure"
+    },
+    "build_always": false,
+    "__internal": {
+      "dev": {
+        "spa": {
+          "iconHash": "b848a1d8cb9da278b6566a947faca0b7"
+        }
+      },
+      "build": {
+        "spa": {
+          "iconHash": "b848a1d8cb9da278b6566a947faca0b7"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,10 @@
+created_at,name,type
+"2019-01-14 00:00:00","On-site","work"
+"2019-01-14 00:00:00","Standard","work"
+"2019-01-14 00:00:00","Standard Weekend","work"
+"2019-01-14 00:00:00","Standard Holiday","work"
+"2019-01-14 00:00:00","Vacation","not-work"
+"2019-01-14 00:00:00","Sick Day","not-work"
+"2019-01-14 00:00:00","Personal Day","not-work"
+"2019-01-14 00:00:00","Unpaid Leave","not-work"
+"2019-01-14 00:00:00","Sick","not-work"
